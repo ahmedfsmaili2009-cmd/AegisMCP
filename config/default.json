@@ -1,0 +1,1 @@
+{"train":[8,20],"test":[21,44],"budgets":[5,10,20,50],"primary":20,"seed":42,"tie_seed_offset":100,"permutation_seed":512,"repeats":3,"max_download_bytes":2500000,"threads":1}

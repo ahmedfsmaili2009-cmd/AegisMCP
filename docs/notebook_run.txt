@@ -1,0 +1,29 @@
+{'python': '3.12.16', 'numpy': '2.3.5', 'pandas': '2.3.3', 'scipy': '1.17.0', 'scikit-learn': '1.8.0', 'joblib': '1.5.3', 'threadpoolctl': '3.6.0', 'psutil': '7.2.2', 'mcp': '1.29.0'}
+8 10403 8222
+20 3209 16
+21 3286 14
+44 237 26
+ capture model  variant  H  P  capacity  ranking      auc  delta_hits
+      21    LR original 14 14         0        0 1.000000           0
+      21    RF original 14 14         0        0 1.000000           0
+      21   MLP original 14 14         0        0 1.000000           0
+      21    LR   masked 14 14         0        0 1.000000           0
+      21    RF   masked 14 14         0        0 1.000000           0
+      21   MLP   masked 14 14         0        0 1.000000           0
+      44    LR original 14 26         6        6 0.538462           0
+      44    RF original 18 26         6        2 0.995625           0
+      44   MLP original 19 26         6        1 0.997630           0
+      44    LR   masked 20 26         6        0 1.000000           6
+      44    RF   masked 19 26         6        1 0.997630           1
+      44   MLP   masked 18 26         6        2 0.994349          -1
+budget  5   10  20  50
+model                 
+LR       5  10  14  14
+MLP      5  10  19  26
+RF       5  10  18  26
+{'21': {'exact_rows': 2251, 'rate': 0.6850273889227023, 'distinct_test': 952, 'shared_distinct': 185}, '44': {'exact_rows': 143, 'rate': 0.6033755274261603, 'distinct_test': 142, 'shared_distinct': 51}}
+LR [('proto', 0.11909), ('orig_pkts', 0.00255), ('conn_state', 0.00061)]
+RF [('proto', 0.15865), ('orig_pkts', 0.00097), ('resp_bytes', -6e-05)]
+MLP [('orig_pkts', 0.51331), ('proto', 0.12249), ('resp_pkts', 0.01306)]
+MCP in-memory 5 artifacts/runs/notebook-2975d6acb9e3
+Notebook code cells OK

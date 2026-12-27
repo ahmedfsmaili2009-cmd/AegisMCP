@@ -1,0 +1,5 @@
+capture,exact_match_in_train,rows,positive,negative
+21,1,2251,8,2243
+21,0,1035,6,1029
+44,1,143,10,133
+44,0,94,16,78

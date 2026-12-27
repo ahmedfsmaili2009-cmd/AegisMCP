@@ -1,0 +1,26 @@
+{
+  "time_utc": "2026-12-26T06:32:58+00:00",
+  "system": "Linux",
+  "machine": "x86_64",
+  "bits": 64,
+  "available_ram_bytes": 9522974720,
+  "disk_free_bytes": 19293630464,
+  "packages": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "psutil": "7.2.2",
+    "mcp": "1.29.0"
+  },
+  "native_threads": [
+    1,
+    1,
+    1
+  ],
+  "readiness": "PASS synthetic only",
+  "writable": true
+}

@@ -1,0 +1,23 @@
+{
+  "id": "COURSE-01",
+  "network_reference": "20261226T064430Z-2be5c3",
+  "linkage": "Hypothetical educational grouping only. No shared incident, subject or device.",
+  "links": {
+    "sms": {
+      "artifact": "sms-5b82083bf033.json",
+      "sha256": "4af47ff755a46213f4cdb886aef59fc3c7cd3a904e53d4e94ae4a52d7c3453a7"
+    },
+    "pe": {
+      "artifact": "pe-b6ef2ddeb1f0.json",
+      "sha256": "2622697cc96c3660bebf6d64c70336866ce18ef5c76ca7fdacc3ff1ee6a3b2af"
+    },
+    "timing": {
+      "artifact": "timing-27da28d75260.json",
+      "sha256": "acf8e971a2c0dff818da35aac9591afcf34f78b745dd593904da20159140490e"
+    },
+    "federated": {
+      "artifact": "federated-d23f76a8069f.json",
+      "sha256": "0efcab254617f1911b9dddbde94b8dce6f58c6f63cb218f002ceb0c05ac08015"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+AegisMCP Windows Performance Benchmark
+CPU: Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz
+OS:  Windows-11-10.0.26200-SP0
+RAM total GB:     11.88
+RAM available GB: 1.56
+Python: 3.14.2 (AMD64)
+
+Offline retrain (3x via spawn worker, MCP in-memory, 1 thread):
+  Run 1: wall=14.590s (core=10.7957s), peak=208.8 MB, mode=MCP in-memory, id=20261226T132930Z-1343ce
+  Run 2: wall=12.788s (core=9.3177s), peak=209.3 MB, mode=MCP in-memory, id=20261226T132944Z-81422c
+  Run 3: wall=11.275s (core=7.9943s), peak=209.0 MB, mode=MCP in-memory, id=20261226T132957Z-c99771
+
+GUI startup & idle RSS (3x via desktop.py --smoke-test):
+  Run 1: total_startup=4207.0 ms, page_sweep=139.3 ms, rss=163.7 MB, pages=9, buttons=68, sklearn_loaded=False
+  Run 2: total_startup=611.3 ms, page_sweep=117.4 ms, rss=161.8 MB, pages=9, buttons=68, sklearn_loaded=False
+  Run 3: total_startup=296.4 ms, page_sweep=109.5 ms, rss=128.1 MB, pages=9, buttons=68, sklearn_loaded=False
+
+Summary:
+  Avg offline retrain wall: 12.884 s
+  Max worker peak working set: 209.3 MB
+  Avg GUI startup: 1704.9 ms
+  Max GUI idle RSS: 163.7 MB

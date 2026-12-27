@@ -1,0 +1,35 @@
+test_t02 (test_core.Capture.test_t02) ... ok
+test_t03 (test_core.Capture.test_t03) ... ok
+test_order (test_core.Metrics.test_order) ... ok
+test_t06 (test_core.Metrics.test_t06) ... ok
+test_t07 (test_core.Metrics.test_t07) ... ok
+test_t04 (test_core.Models.test_t04) ... ok
+test_t05 (test_core.Models.test_t05) ... ok
+test_t08 (test_core.Robust.test_t08) ... ok
+test_t09 (test_core.Robust.test_t09) ... ok
+test_t10 (test_mcp.Tools.test_t10) ... ok
+test_t11 (test_mcp.Tools.test_t11) ... ok
+test_unlabelled (test_output.NoLabels.test_unlabelled) ... ok
+test_t12 (test_output.Output.test_t12) ... ok
+test_t14 (test_output.Output.test_t14) ... 8 10403 8222 {'duration': 6185, 'orig_bytes': 6185, 'resp_bytes': 6185, 'orig_pkts': 0, 'resp_pkts': 0, 'proto': 0, 'service': 10403, 'conn_state': 0} 
+20 3209 16 {'duration': 885, 'orig_bytes': 885, 'resp_bytes': 885, 'orig_pkts': 0, 'resp_pkts': 0, 'proto': 0, 'service': 2617, 'conn_state': 0} 
+21 3286 14 {'duration': 1161, 'orig_bytes': 1161, 'resp_bytes': 1161, 'orig_pkts': 0, 'resp_pkts': 0, 'proto': 0, 'service': 1362, 'conn_state': 0} {'exact_rows': 2251, 'rate': 0.6850273889227023, 'distinct_test': 952, 'shared_distinct': 185}
+44 237 26 {'duration': 81, 'orig_bytes': 81, 'resp_bytes': 81, 'orig_pkts': 0, 'resp_pkts': 0, 'proto': 0, 'service': 226, 'conn_state': 0} {'exact_rows': 143, 'rate': 0.6033755274261603, 'distinct_test': 142, 'shared_distinct': 51}
+{'LR': {'fit_seconds': 0.05026, 'warnings': [], 'iterations': [15], 'pca_features': None}, 'RF': {'fit_seconds': 0.29144, 'warnings': [], 'iterations': None, 'pca_features': None}, 'MLP': {'fit_seconds': 0.44984, 'warnings': [], 'iterations': [13], 'pca_features': 4}}
+1/4 Checking four capture hashes and labels...
+2/4 Training 3 pipelines and computing explanations...
+3/4 Creating read-only investigation...
+4/4 Exporting offline reports...
+{'peak_rss_bytes': 229232640, 'wall_seconds': 3.6888, 'mode': 'MCP in-memory', 'run_id': '20261226T064714Z-6eadf2', 'rows': 48}
+1/4 Checking four capture hashes and labels...
+2/4 Training 3 pipelines and computing explanations...
+3/4 Creating read-only investigation...
+4/4 Exporting offline reports...
+ok
+test_t13 (test_summary.Summary.test_t13) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 14.424s
+
+OK
+{'peak_rss_bytes': 230957056, 'wall_seconds': 3.2241, 'mode': 'Python fallback', 'run_id': '20261226T064718Z-c3da0d', 'rows': 48}

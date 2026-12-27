@@ -1,0 +1,83 @@
+Source rehearsal before adding release documentation and this evidence file.
+The extracted archive contained 87 indexed files + SHA256SUMS.txt. Counts in the final source zip include the added documentation. No original logs or cache were bundled. The four authorized log files and the two optional lab files were supplied as test cache only after the pristine check.
+87 checksums OK. 48 aggregate rows. No private evidence.
+Chromium 158.0.8127.0
+PASS Preview.html 1366 ar+en 4 views, blind, reset, CSV, PDF, snapshot, network=0, overflow=0
+PASS Preview.html 768 ar+en 4 views, blind, reset, CSV, PDF, snapshot, network=0, overflow=0
+PASS Preview.html 360 ar+en 4 views, blind, reset, CSV, PDF, snapshot, network=0, overflow=0
+1/4 Checking four capture hashes and labels...
+2/4 Training 3 pipelines and computing explanations...
+3/4 Creating read-only investigation...
+4/4 Exporting offline reports...
+{'peak_rss_bytes': 211902464, 'wall_seconds': 4.6876, 'mode': 'MCP in-memory', 'run_id': '20261226T065231Z-3b02b2', 'rows': 48}
+Open artifacts/runs/20261226T065231Z-3b02b2/Results.html
+test_t02 (test_core.Capture.test_t02) ... ok
+test_t03 (test_core.Capture.test_t03) ... ok
+test_order (test_core.Metrics.test_order) ... ok
+test_t06 (test_core.Metrics.test_t06) ... ok
+test_t07 (test_core.Metrics.test_t07) ... ok
+test_t04 (test_core.Models.test_t04) ... ok
+test_t05 (test_core.Models.test_t05) ... ok
+test_t08 (test_core.Robust.test_t08) ... ok
+test_t09 (test_core.Robust.test_t09) ... ok
+test_t10 (test_mcp.Tools.test_t10) ... ok
+test_t11 (test_mcp.Tools.test_t11) ... ok
+test_unlabelled (test_output.NoLabels.test_unlabelled) ... ok
+test_t12 (test_output.Output.test_t12) ... ok
+test_t14 (test_output.Output.test_t14) ... 8 10403 8222 {'duration': 6185, 'orig_bytes': 6185, 'resp_bytes': 6185, 'orig_pkts': 0, 'resp_pkts': 0, 'proto': 0, 'service': 10403, 'conn_state': 0} 
+20 3209 16 {'duration': 885, 'orig_bytes': 885, 'resp_bytes': 885, 'orig_pkts': 0, 'resp_pkts': 0, 'proto': 0, 'service': 2617, 'conn_state': 0} 
+21 3286 14 {'duration': 1161, 'orig_bytes': 1161, 'resp_bytes': 1161, 'orig_pkts': 0, 'resp_pkts': 0, 'proto': 0, 'service': 1362, 'conn_state': 0} {'exact_rows': 2251, 'rate': 0.6850273889227023, 'distinct_test': 952, 'shared_distinct': 185}
+44 237 26 {'duration': 81, 'orig_bytes': 81, 'resp_bytes': 81, 'orig_pkts': 0, 'resp_pkts': 0, 'proto': 0, 'service': 226, 'conn_state': 0} {'exact_rows': 143, 'rate': 0.6033755274261603, 'distinct_test': 142, 'shared_distinct': 51}
+{'LR': {'fit_seconds': 0.0625, 'warnings': [], 'iterations': [15], 'pca_features': None}, 'RF': {'fit_seconds': 0.33499, 'warnings': [], 'iterations': None, 'pca_features': None}, 'MLP': {'fit_seconds': 0.37602, 'warnings': [], 'iterations': [13], 'pca_features': 4}}
+1/4 Checking four capture hashes and labels...
+2/4 Training 3 pipelines and computing explanations...
+3/4 Creating read-only investigation...
+4/4 Exporting offline reports...
+{'peak_rss_bytes': 229027840, 'wall_seconds': 4.5835, 'mode': 'MCP in-memory', 'run_id': '20261226T065245Z-431dfb', 'rows': 48}
+1/4 Checking four capture hashes and labels...
+2/4 Training 3 pipelines and computing explanations...
+3/4 Creating read-only investigation...
+4/4 Exporting offline reports...
+ok
+test_t13 (test_summary.Summary.test_t13) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 14.960s
+
+OK
+{'peak_rss_bytes': 230428672, 'wall_seconds': 3.3363, 'mode': 'Python fallback', 'run_id': '20261226T065250Z-0cf31e', 'rows': 48}
+....
+----------------------------------------------------------------------
+Ran 4 tests in 1.191s
+
+OK
+{'python': '3.12.16', 'numpy': '2.3.5', 'pandas': '2.3.3', 'scipy': '1.17.0', 'scikit-learn': '1.8.0', 'joblib': '1.5.3', 'threadpoolctl': '3.6.0', 'psutil': '7.2.2', 'mcp': '1.29.0'}
+8 10403 8222
+20 3209 16
+21 3286 14
+44 237 26
+ capture model  variant  H  P  capacity  ranking      auc  delta_hits
+      21    LR original 14 14         0        0 1.000000           0
+      21    RF original 14 14         0        0 1.000000           0
+      21   MLP original 14 14         0        0 1.000000           0
+      21    LR   masked 14 14         0        0 1.000000           0
+      21    RF   masked 14 14         0        0 1.000000           0
+      21   MLP   masked 14 14         0        0 1.000000           0
+      44    LR original 14 26         6        6 0.538462           0
+      44    RF original 18 26         6        2 0.995625           0
+      44   MLP original 19 26         6        1 0.997630           0
+      44    LR   masked 20 26         6        0 1.000000           6
+      44    RF   masked 19 26         6        1 0.997630           1
+      44   MLP   masked 18 26         6        2 0.994349          -1
+budget  5   10  20  50
+model                 
+LR       5  10  14  14
+MLP      5  10  19  26
+RF       5  10  18  26
+{'21': {'exact_rows': 2251, 'rate': 0.6850273889227023, 'distinct_test': 952, 'shared_distinct': 185}, '44': {'exact_rows': 143, 'rate': 0.6033755274261603, 'distinct_test': 142, 'shared_distinct': 51}}
+LR [('proto', 0.11909), ('orig_pkts', 0.00255), ('conn_state', 0.00061)]
+RF [('proto', 0.15865), ('orig_pkts', 0.00097), ('resp_bytes', -6e-05)]
+MLP [('orig_pkts', 0.51331), ('proto', 0.12249), ('resp_pkts', 0.01306)]
+MCP in-memory 5 artifacts/runs/notebook-176b718f5aff
+Notebook code cells OK
+MATCH 48 rows from arabic path

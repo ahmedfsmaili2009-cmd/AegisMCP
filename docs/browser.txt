@@ -1,0 +1,7 @@
+Chromium 158.0.8127.0
+PASS Preview.html 1366 ar+en 4 views, blind, reset, CSV, PDF, snapshot, network=0, overflow=0
+PASS Preview.html 768 ar+en 4 views, blind, reset, CSV, PDF, snapshot, network=0, overflow=0
+PASS Preview.html 360 ar+en 4 views, blind, reset, CSV, PDF, snapshot, network=0, overflow=0
+PASS Results.html 1366 ar+en 4 views, blind, reset, CSV, PDF, snapshot, network=0, overflow=0
+PASS Results.html 768 ar+en 4 views, blind, reset, CSV, PDF, snapshot, network=0, overflow=0
+PASS Results.html 360 ar+en 4 views, blind, reset, CSV, PDF, snapshot, network=0, overflow=0

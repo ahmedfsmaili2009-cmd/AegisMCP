@@ -1,0 +1,137 @@
+{
+  "run_id": "20261226T064430Z-2be5c3",
+  "time_utc": "2026-12-26T06:44:31+00:00",
+  "packages": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "psutil": "7.2.2",
+    "mcp": "1.29.0"
+  },
+  "models": {
+    "LR": {
+      "fit_seconds": 0.05806,
+      "warnings": [],
+      "iterations": [
+        15
+      ],
+      "pca_features": null
+    },
+    "RF": {
+      "fit_seconds": 0.2006,
+      "warnings": [],
+      "iterations": null,
+      "pca_features": null
+    },
+    "MLP": {
+      "fit_seconds": 0.41767,
+      "warnings": [],
+      "iterations": [
+        13
+      ],
+      "pca_features": 4
+    }
+  },
+  "settings": {
+    "train": [
+      8,
+      20
+    ],
+    "test": [
+      21,
+      44
+    ],
+    "budgets": [
+      5,
+      10,
+      20,
+      50
+    ],
+    "primary": 20,
+    "seed": 42,
+    "tie_seed_offset": 100,
+    "permutation_seed": 512,
+    "repeats": 3,
+    "max_download_bytes": 2500000,
+    "threads": 1
+  },
+  "dataset_version": "IoT-23 1.0.0",
+  "train_n": 13612,
+  "train_p": 8238,
+  "train_missing": {
+    "duration": 7070,
+    "orig_bytes": 7070,
+    "resp_bytes": 7070,
+    "orig_pkts": 0,
+    "resp_pkts": 0,
+    "proto": 0,
+    "service": 13020,
+    "conn_state": 0
+  },
+  "overlap": {
+    "21": {
+      "exact_rows": 2251,
+      "rate": 0.6850273889227023,
+      "distinct_test": 952,
+      "shared_distinct": 185
+    },
+    "44": {
+      "exact_rows": 143,
+      "rate": 0.6033755274261603,
+      "distinct_test": 142,
+      "shared_distinct": 51
+    }
+  },
+  "missing": {
+    "21/original": {
+      "duration": 1161,
+      "orig_bytes": 1161,
+      "resp_bytes": 1161,
+      "orig_pkts": 0,
+      "resp_pkts": 0,
+      "proto": 0,
+      "service": 1362,
+      "conn_state": 0
+    },
+    "21/masked": {
+      "duration": 1161,
+      "orig_bytes": 3286,
+      "resp_bytes": 3286,
+      "orig_pkts": 0,
+      "resp_pkts": 0,
+      "proto": 0,
+      "service": 1362,
+      "conn_state": 0
+    },
+    "44/original": {
+      "duration": 81,
+      "orig_bytes": 81,
+      "resp_bytes": 81,
+      "orig_pkts": 0,
+      "resp_pkts": 0,
+      "proto": 0,
+      "service": 226,
+      "conn_state": 0
+    },
+    "44/masked": {
+      "duration": 81,
+      "orig_bytes": 237,
+      "resp_bytes": 237,
+      "orig_pkts": 0,
+      "resp_pkts": 0,
+      "proto": 0,
+      "service": 226,
+      "conn_state": 0
+    }
+  },
+  "sha256": {
+    "8": "4877ca8f0f01902fbd18d28b7d06cb3d0be082355b7f2c8862c9deef1782eb8a",
+    "20": "ef48ad72f65efd13d517223e61e4d877ba53a082ddb8159324b18d3f310d0711",
+    "21": "b63db259aead078f50fc150aa97ace4d1f69576e1245334962759d978ce437eb",
+    "44": "12cd99bcda78140dd5f31cf3d786642f150e42e0ebc3599190f35314e406f71f"
+  }
+}

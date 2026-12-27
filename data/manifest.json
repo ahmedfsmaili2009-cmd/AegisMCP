@@ -1,0 +1,35 @@
+{
+  "version": "IoT-23 1.0.0",
+  "doi": "10.5281/zenodo.4743746",
+  "license": "CC BY 4.0",
+  "captures": {
+    "8": {
+      "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-IoT-Malware-Capture-8-1/bro/conn.log.labeled",
+      "sha256": "4877ca8f0f01902fbd18d28b7d06cb3d0be082355b7f2c8862c9deef1782eb8a",
+      "rows": 10403,
+      "positive": 8222,
+      "role": "train"
+    },
+    "20": {
+      "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-IoT-Malware-Capture-20-1/bro/conn.log.labeled",
+      "sha256": "ef48ad72f65efd13d517223e61e4d877ba53a082ddb8159324b18d3f310d0711",
+      "rows": 3209,
+      "positive": 16,
+      "role": "train"
+    },
+    "21": {
+      "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-IoT-Malware-Capture-21-1/bro/conn.log.labeled",
+      "sha256": "b63db259aead078f50fc150aa97ace4d1f69576e1245334962759d978ce437eb",
+      "rows": 3286,
+      "positive": 14,
+      "role": "test"
+    },
+    "44": {
+      "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-IoT-Malware-Capture-44-1/bro/conn.log.labeled",
+      "sha256": "12cd99bcda78140dd5f31cf3d786642f150e42e0ebc3599190f35314e406f71f",
+      "rows": 237,
+      "positive": 26,
+      "role": "test"
+    }
+  }
+}

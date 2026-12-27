@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#102F35"/>
+      <stop offset="100%" stop-color="#006E5C"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#006E5C"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#112233"/>
+      <stop offset="100%" stop-color="#0C2B30"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="220" fill="url(#bg)"/>
+  <path d="M512 132 L812 246 V492 C812 694 678 836 512 900 C346 836 212 694 212 492 V246 Z" fill="url(#shield)"/>
+  <path d="M512 184 L764 280 V488 C764 662 652 786 512 842 C372 786 260 662 260 488 V280 Z" fill="url(#inner)"/>
+  <g stroke="#62EDBF" stroke-width="20" stroke-linecap="round" opacity="0.9">
+    <line x1="512" y1="322" x2="368" y2="478"/>
+    <line x1="512" y1="322" x2="656" y2="478"/>
+    <line x1="368" y1="478" x2="656" y2="478"/>
+    <line x1="368" y1="478" x2="432" y2="660"/>
+    <line x1="656" y1="478" x2="592" y2="660"/>
+    <line x1="432" y1="660" x2="592" y2="660"/>
+    <line x1="512" y1="322" x2="512" y2="520"/>
+    <line x1="512" y1="520" x2="432" y2="660"/>
+    <line x1="512" y1="520" x2="592" y2="660"/>
+  </g>
+  <g>
+    <circle cx="512" cy="322" r="36" fill="#38BDF8" stroke="#F8FAFC" stroke-width="10"/>
+    <circle cx="368" cy="478" r="30" fill="#62EDBF" stroke="#0B1120" stroke-width="8"/>
+    <circle cx="656" cy="478" r="30" fill="#62EDBF" stroke="#0B1120" stroke-width="8"/>
+    <circle cx="512" cy="520" r="38" fill="#F8FAFC" stroke="#0369A1" stroke-width="10"/>
+    <circle cx="432" cy="660" r="26" fill="#38BDF8" stroke="#0B1120" stroke-width="8"/>
+    <circle cx="592" cy="660" r="26" fill="#38BDF8" stroke="#0B1120" stroke-width="8"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "source": "synthetic fixture",
+  "shared_families": 0,
+  "train": 160,
+  "test": 40,
+  "normal_train": 83,
+  "RF_AUC": 0.69693094629156,
+  "isolation_AUC": 0.5063938618925831,
+  "limit": "Anomaly is not evidence of zero-day activity."
+}

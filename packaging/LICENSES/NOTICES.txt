@@ -1,0 +1,32 @@
+AegisMCP 1.1.0 — Third-Party Notices & Dataset Citation
+========================================================
+
+1. Dataset Citation
+-------------------
+IoT-23 Dataset (Stratosphere Laboratory, CTU Prague)
+DOI: 10.5281/zenodo.4743746
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Note: The raw IoT-23 capture logs are NOT bundled inside this archive. They are
+downloaded directly from the official CTU HTTPS URLs after explicit user consent
+and verified locally by SHA-256.
+
+2. Key Runtime Dependencies
+---------------------------
+- PyQt6 (6.12.2): GNU General Public License v3.0 (GPLv3) or Riverbank Commercial License.
+  NOTE FOR DISTRIBUTORS: Distributing a frozen application containing PyQt6 requires
+  compliance with GPLv3 obligations (or holding a commercial license).
+- Qt 6 (PyQt6-Qt6 6.12.1): LGPLv3 / GPLv3 / Commercial.
+- NumPy (2.3.5): BSD 3-Clause License.
+- SciPy (1.17.0): BSD 3-Clause License.
+- pandas (2.3.3): BSD 3-Clause License.
+- scikit-learn (1.8.0): BSD 3-Clause License.
+- joblib (1.5.3): BSD 3-Clause License.
+- threadpoolctl (3.6.0): BSD 3-Clause License.
+- psutil (7.2.2): BSD 3-Clause License.
+- MCP Python SDK (mcp 1.30.0): MIT License.
+- pydantic / pydantic-settings (2.14.x): MIT License.
+- PyInstaller bootloader (6.22.3): GPLv2+ with special linking exception.
+
+3. Checksums
+------------
+Verify file integrity using SHA256SUMS.txt inside the extracted AegisMCP folder.

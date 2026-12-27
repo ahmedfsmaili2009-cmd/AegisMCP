@@ -1,0 +1,29 @@
+Reference: metrics.csv
+Run:       artifacts/runs/20261226T202354Z-fa1c73/metrics.csv
+Rows:      ref=48 cur=48
+Outcome int mismatches: 0
+String mismatches:      0
+Float diffs > 1e-12:    0
+Max abs float diff:
+  precision: 0.000e+00
+  recall: 0.000e+00
+  f1: 0.000e+00
+  auc: 1.110e-16
+  expected: 0.000e+00
+Float diff details (first 20):
+  Row 32 (44/original/MLP/5) auc: diff=1.110e-16
+  Row 33 (44/original/MLP/10) auc: diff=1.110e-16
+  Row 34 (44/original/MLP/20) auc: diff=1.110e-16
+  Row 35 (44/original/MLP/50) auc: diff=1.110e-16
+  Row 44 (44/masked/MLP/5) auc: diff=1.110e-16
+  Row 45 (44/masked/MLP/10) auc: diff=1.110e-16
+  Row 46 (44/masked/MLP/20) auc: diff=1.110e-16
+  Row 47 (44/masked/MLP/50) auc: diff=1.110e-16
+Platform float-equality diagnostics (not outcomes):
+  Row 10 (21/original/MLP/20) tied: ref='1017' cur='1016'
+  Row 11 (21/original/MLP/50) tied: ref='1017' cur='1016'
+  Row 22 (21/masked/MLP/20) tied: ref='1017' cur='1016'
+  Row 23 (21/masked/MLP/50) tied: ref='1017' cur='1016'
+  Row 35 (44/original/MLP/50) tied: ref='72' cur='71'
+  Row 47 (44/masked/MLP/50) tied: ref='72' cur='71'
+RESULT: PASS (outcomes exact; 6 tie-diagnostic differences from float ULP)

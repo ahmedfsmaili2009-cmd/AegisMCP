@@ -1,0 +1,9 @@
+test_federated (__main__.Labs.test_federated) ... ok
+test_pe (__main__.Labs.test_pe) ... ok
+test_sms (__main__.Labs.test_sms) ... ok
+test_timing (__main__.Labs.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.065s
+
+OK
