@@ -360,6 +360,8 @@
       var maxS = document.documentElement.scrollHeight - window.innerHeight;
       if (progress) progress.style.transform = 'scaleX(' + (maxS > 0 ? Math.min(1, Math.max(0, sy / maxS)) : 0).toFixed(4) + ')';
       if (header) header.classList.toggle('is-scrolled', sy > 18);
+      var mIdxWrap = byId('mobile-section-index');
+      if (mIdxWrap) mIdxWrap.classList.toggle('is-shown', sy > 220);
       if (!sections.length) return;
       var active = sections[0];
       for (var i = 0; i < sections.length; i++) {

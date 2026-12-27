@@ -3587,12 +3587,53 @@ html[lang=ar] {
 }
 .mobile-index-head { color: var(--text-muted); }
 
+/* Responsive 4-column balanced metric row on project pages */
+.v4-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: clamp(1.65rem, 3vw, 2.35rem);
+}
+.v4-stats-row .metric-card {
+  grid-column: span 1 !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  padding: 1.05rem 1.15rem;
+}
+
+/* Keep mobile section index hidden at top of hero so it never overlaps hero card */
+@media (max-width: 1120px) {
+  .mobile-index {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 220ms ease;
+  }
+  .mobile-index.is-shown,
+  .mobile-index.is-open {
+    opacity: 1;
+  }
+  .mobile-index.is-shown .mobile-index-toggle,
+  .mobile-index.is-open .mobile-index-toggle {
+    pointer-events: auto;
+  }
+  .mobile-index:not(.is-shown):not(.is-open) .mobile-index-toggle {
+    pointer-events: none;
+  }
+}
+
 /* Responsive adjustments (320px -> 2560px) */
 @media (max-width: 1120px) {
   .v4-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+@media (max-width: 900px) {
+  .v4-stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 768px) {
   .v4-grid-2, .v4-grid-3, .v4-gallery-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .v4-stats-row { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
   .owner-banner { font-size: 0.82rem; padding-block: 0.5rem; }
