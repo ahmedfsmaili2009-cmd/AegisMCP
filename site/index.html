@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AegisMCP — Offline Network Triage · Applied Machine Learning | Ahmed Smaili</title>
+  <meta name="description" content="Offline Windows desktop lab comparing Logistic Regression, Random Forest, and MLP under fixed network-flow review budgets with blind review, Zeek analysis, and read-only local MCP tools.">
+  <meta name="author" content="Ahmed Smaili">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://ahmed-smail.me/AegisMCP/">
+  <link rel="alternate" hreflang="en" href="https://ahmed-smail.me/AegisMCP/">
+  <link rel="alternate" hreflang="ar" href="https://ahmed-smail.me/AegisMCP/ar/">
+  <link rel="alternate" hreflang="fr" href="https://ahmed-smail.me/AegisMCP/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://ahmed-smail.me/AegisMCP/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://ahmed-smail.me/AegisMCP/">
+  <meta property="og:title" content="AegisMCP — Ahmed Smaili">
+  <meta property="og:description" content="Offline Windows desktop lab comparing Logistic Regression, Random Forest, and MLP under fixed network-flow review budgets with blind review, Zeek analysis, and read-only local MCP tools.">
+  <meta property="og:image" content="https://ahmed-smail.me/AegisMCP/assets/01-overview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AegisMCP — Ahmed Smaili">
+  <meta name="twitter:description" content="Offline Windows desktop lab comparing Logistic Regression, Random Forest, and MLP under fixed network-flow review budgets with blind review, Zeek analysis, and read-only local MCP tools.">
+  <meta name="twitter:image" content="https://ahmed-smail.me/AegisMCP/assets/01-overview.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Noto+Naskh+Arabic:wght@600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AegisMCP", "description": "Offline Windows desktop lab comparing Logistic Regression, Random Forest, and MLP under fixed network-flow review budgets with blind review, Zeek analysis, and read-only local MCP tools.", "url": "https://ahmed-smail.me/AegisMCP/", "codeRepository": "https://github.com/ahmedfsmaili2009-cmd/AegisMCP", "inLanguage": "en", "programmingLanguage": "Python", "author": {"@type": "Person", "@id": "https://ahmed-smail.me/#person", "name": "Ahmed Smaili", "alternateName": "احمد بن فتحي اسماعلي", "url": "https://ahmed-smail.me/", "sameAs": ["https://github.com/ahmedfsmaili2009-cmd", "https://www.linkedin.com/in/ahmedsmaili09/"]}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="owner-banner" role="region" aria-label="Author note">
+    <div class="container owner-banner-inner">
+      <span class="owner-banner-mark" dir="ltr">AS<span>.</span></span>
+      <span class="owner-banner-text">Hi, I’m Ahmed. This is one of my projects.</span>
+      <a class="owner-banner-link" href="https://ahmed-smail.me/">View my portfolio</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./"><span class="brand-mark" dir="ltr">AS<span>.</span></span> <span class="ltr">AegisMCP</span></a>
+      <div class="header-controls">
+        <nav class="lang-nav" aria-label="Language">
+          <a class="lang-link" href="./" aria-current="page">EN</a>
+          <a class="lang-link" href="ar/">AR</a>
+          <a class="lang-link" href="fr/">FR</a>
+        </nav>
+        <button class="theme-btn" id="theme-toggle" type="button" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Offline Network Triage · Applied Machine Learning</span>
+        <h1 class="ltr">AegisMCP</h1>
+        <p class="lead">Three local machine learning models rank network flows under a fixed review budget so an analyst can review a blind queue, inspect evidence with five read-only MCP tools, and examine Zeek logs offline.</p>
+        <div class="cta-row">
+          
+          <a class="btn btn-primary" href="https://github.com/ahmedfsmaili2009-cmd/AegisMCP" target="_blank" rel="noopener noreferrer">View source on GitHub</a>
+          <a class="btn btn-secondary" href="https://ahmed-smail.me/">View my portfolio</a>
+        </div>
+        <figure class="hero-shot">
+          <img src="assets/01-overview.png" alt="Overview workspace showing offline triage navigation and local dataset controls." width="1366" height="720">
+          <figcaption>Overview workspace showing offline triage navigation and local dataset controls.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ov-h">
+      <div class="container">
+        <h2 id="ov-h">What it does</h2>
+        <div class="grid-2"><div class="card"><h3>Fixed-budget triage</h3><p>Compares Logistic Regression, Random Forest, and MLP across K = 5, 10, 20, and 50 flows on historical IoT-23 captures (3,523 labelled evaluation flows; 13,612 training flows).</p></div>
+<div class="card"><h3>Blind human review</h3><p>Freezes analyst review decisions before revealing ground-truth labels and separates practice repeats from initial scores.</p></div>
+<div class="card"><h3>Read-only MCP tools</h3><p>Exposes five deterministic in-memory MCP investigation tools without outbound network requests or write access.</p></div>
+<div class="card"><h3>Zeek timing &amp; privacy</h3><p>Analyzes Zeek conn.log timing patterns locally under a default-deny application network policy (9/9 privacy self-tests).</p></div></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="met-h"><div class="container"><h2 id="met-h">Verified reference metrics at budget K = 20 (source: metrics.csv, run 20261226T064430Z-2be5c3)</h2>
+<div class="table-wrap" role="region" aria-label="IoT-23 K=20 metrics" tabindex="0">
+  <table>
+    <thead><tr><th>Capture</th><th>Model</th><th>Hits / Malicious</th><th>Precision@20</th><th>Recall@20</th><th>Full AUC</th><th>Masked Hits</th></tr></thead>
+    <tbody>
+      <tr><td>21</td><td>LR / RF / MLP</td><td>14 / 14</td><td>70%</td><td>100%</td><td>1.0000</td><td>14</td></tr>
+      <tr><td>44</td><td>LR</td><td>14 / 26</td><td>70%</td><td>53.85%</td><td>0.5385</td><td>20</td></tr>
+      <tr><td>44</td><td>RF</td><td>18 / 26</td><td>90%</td><td>69.23%</td><td>0.9956</td><td>19</td></tr>
+      <tr><td>44</td><td>MLP</td><td>19 / 26</td><td>95%</td><td>73.08%</td><td>0.9976</td><td>18</td></tr>
+    </tbody>
+  </table>
+</div>
+<p style="margin-top:.75rem;font-size:.88rem;">On Capture 44, six malicious flows could not fit inside K = 20 even with a perfect ranking. Results reflect historical public captures only — not production detection guarantees.</p></div></section>
+    <section class="section" aria-labelledby="gal-h"><div class="container"><h2 id="gal-h">Application screenshots</h2><div class="grid-gallery"><figure class="gallery-item"><img src="assets/01-overview.png" alt="Overview workspace showing offline triage navigation and local dataset controls." loading="lazy" width="1366" height="720"><figcaption>Overview workspace showing offline triage navigation and local dataset controls.</figcaption></figure>
+<figure class="gallery-item"><img src="assets/02-results.png" alt="Side-by-side comparison of LR, RF, and MLP across fixed review budgets (K = 5, 10, 20, 50)." loading="lazy" width="1366" height="720"><figcaption>Side-by-side comparison of LR, RF, and MLP across fixed review budgets (K = 5, 10, 20, 50).</figcaption></figure>
+<figure class="gallery-item"><img src="assets/03-roc.png" alt="ROC curves and permutation feature-importance diagnostics on the historical benchmark." loading="lazy" width="1366" height="720"><figcaption>ROC curves and permutation feature-importance diagnostics on the historical benchmark.</figcaption></figure>
+<figure class="gallery-item"><img src="assets/04-investigation.png" alt="Five built-in read-only local MCP investigation tools inspecting flow evidence." loading="lazy" width="1366" height="720"><figcaption>Five built-in read-only local MCP investigation tools inspecting flow evidence.</figcaption></figure>
+<figure class="gallery-item"><img src="assets/05-behavior.png" alt="Offline Zeek conn.log timing analysis with session aliases and live-file rotation handling." loading="lazy" width="1366" height="720"><figcaption>Offline Zeek conn.log timing analysis with session aliases and live-file rotation handling.</figcaption></figure>
+<figure class="gallery-item"><img src="assets/06-privacy.png" alt="Privacy Center confirming default-deny network policy and 9/9 local privacy self-tests." loading="lazy" width="1366" height="720"><figcaption>Privacy Center confirming default-deny network policy and 9/9 local privacy self-tests.</figcaption></figure></div></div></section>
+
+    <section class="section" aria-labelledby="st-h">
+      <div class="container">
+        <h2 id="st-h">Architecture &amp; files</h2>
+        <div class="table-wrap" role="region" aria-label="Architecture &amp; files" tabindex="0">
+          <table>
+            <thead><tr><th>Module / file</th><th>Responsibility</th></tr></thead>
+            <tbody><tr><td><code>desktop.py / ui/</code></td><td>PyQt6 desktop workspace and non-blocking worker threads.</td></tr>
+<tr><td><code>src/</code></td><td>Training, fixed-budget ranking, feature masking, Zeek parsing, and privacy checks.</td></tr>
+<tr><td><code>metrics.csv / RESULTS.md</code></td><td>Frozen reference evaluation metrics at K = 5, 10, 20, and 50.</td></tr>
+<tr><td><code>verify.py / tests/</code></td><td>Offline verification suite and privacy self-tests.</td></tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin:1.35rem 0 .5rem;font-size:1rem;">Run locally</h3>
+        <pre><code>git clone https://github.com/ahmedfsmaili2009-cmd/AegisMCP.git
+cd AegisMCP
+python verify.py</code></pre>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lm-h">
+      <div class="container">
+        <h2 id="lm-h">Scope &amp; limitations</h2>
+        <div class="card">
+          <ul><li>Independent educational student project; not sponsored, certified, or endorsed by Johns Hopkins University.</li>
+<li>Flows are not independent security incidents; historical IoT-23 captures contain few positive examples and share families with training data.</li>
+<li>Feature-masking deltas (orig_bytes, resp_bytes) describe sample-level behavior under fixed imputation and do not imply a rule for dropping telemetry in production.</li>
+<li>Local reference timing was recorded on Linux x86-64; desktop packaging targets CPU-only Windows without assuming AVX2 or GPU.</li></ul>
+        </div>
+        <h3 style="margin:1.35rem 0 .5rem;font-size:1rem;">Related coursework</h3>
+        <div class="notice">Built to apply concepts from the Johns Hopkins University AI for Cybersecurity Specialization (STO0C0OA4OMP). <a class="owner-banner-link" href="https://coursera.org/verify/specialization/STO0C0OA4OMP" target="_blank" rel="noopener noreferrer">Verify specialization on Coursera</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>Independent educational project by Ahmed Smaili.</span>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://ahmed-smail.me/">Portfolio</a>
+        <a href="https://github.com/ahmedfsmaili2009-cmd/AegisMCP" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ahmedsmaili09/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
